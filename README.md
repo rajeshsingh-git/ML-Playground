@@ -1,4 +1,4 @@
-# The AI Gym · ML Playground
+# ML Playground
 
 Open **index.html** directly in Chrome, Edge or Firefox. No package install, API key, account or network is required for the default dashboard. Run `python -m http.server 8080 --bind 127.0.0.1` in this folder for a local web preview. For deployment copy only index.html, style.css, house.svg, models.js, engine.js, app.js, labs.js and data.js into a static directory. Preserve their relative paths and serve the directory with a trailing slash.
 
